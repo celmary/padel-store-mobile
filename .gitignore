@@ -1,0 +1,36 @@
+# Dependencias
+node_modules/
+
+# Archivos generados por Cordova
+platforms/
+plugins/
+
+# Compilacion Android
+build/
+.gradle/
+local.properties
+*.apk
+*.aab
+
+# Certificados y firma digital
+*.keystore
+*.jks
+*.p12
+*.pem
+*.key
+build.json
+
+# Variables de entorno
+.env
+.env.*
+!.env.example
+
+# Editores
+.vscode/
+.idea/
+*.iml
+
+# Archivos temporales
+*.log
+.DS_Store
+Thumbs.db
